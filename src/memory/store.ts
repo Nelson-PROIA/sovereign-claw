@@ -13,7 +13,7 @@ import {
   FeatureAttempt,
 } from "./types.js";
 
-const MEMORY_DIR = path.join(os.homedir(), ".sovereign-claw");
+const MEMORY_DIR = path.join(os.homedir(), ".gitclaw");
 const MEMORY_FILE = path.join(MEMORY_DIR, "memory.json");
 
 function ensureDir() {
@@ -179,9 +179,9 @@ export function findRepoByUrl(repoUrl: string): string | null {
   return null;
 }
 
-// Feature attempt tracking — stored as markdown in ~/.sovereign-claw/attempts/
+// Feature attempt tracking — stored as markdown in ~/.gitclaw/attempts/
 
-const ATTEMPTS_DIR = path.join(os.homedir(), ".sovereign-claw", "attempts");
+const ATTEMPTS_DIR = path.join(os.homedir(), ".gitclaw", "attempts");
 
 export function saveFeatureAttempt(attempt: FeatureAttempt): void {
   const dir = path.join(ATTEMPTS_DIR, attempt.repoId.replace("/", "_"));
@@ -205,7 +205,7 @@ ${attempt.request}
 - Completed: ${attempt.completedAt || "In progress"}
 
 ---
-*Sovereign-Claw attempt tracking*
+*GitClaw attempt tracking*
 `;
   fs.writeFileSync(filePath, md);
 }

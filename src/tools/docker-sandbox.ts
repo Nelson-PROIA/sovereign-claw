@@ -79,10 +79,10 @@ export async function runSandboxBuild(
   const pushSection = config.githubToken
     ? `
 echo "=== Committing changes ==="
-git config user.email "sovereign-claw@bot"
-git config user.name "Sovereign-Claw"
+git config user.email "gitclaw@bot"
+git config user.name "GitClaw"
 git add -A
-git commit -m "feat: implementation by Sovereign-Claw" --allow-empty
+git commit -m "feat: implementation by GitClaw" --allow-empty
 echo "=== Pushing branch ==="
 git push -u origin '${config.branchName}' 2>&1
 echo "=== Push successful ==="

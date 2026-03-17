@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sovereign-Claw: Run a single message through the CLI orchestrator.
+# GitClaw: Run a single message through the CLI orchestrator.
 # Usage: bash scripts/demo.sh [MESSAGE] [CHAT_ID]
 #   MESSAGE   The message to send (default: "Add a dark mode toggle to the navbar")
 #   CHAT_ID   Session identifier (default: "demo-cli")
@@ -12,7 +12,7 @@ CHAT_ID="${2:-demo-cli}"
 REQUEST="${1:-Add a dark mode toggle to the navbar}"
 
 echo ""
-echo "🦞 Sovereign-Claw Demo"
+echo "🦞 GitClaw Demo"
 echo "========================"
 echo "  Chat ID: $CHAT_ID"
 echo "  Message: $REQUEST"

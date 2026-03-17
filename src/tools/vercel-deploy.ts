@@ -24,7 +24,7 @@ export function deployToVercel(repoPath: string): string {
 
   // Derive project name from repo directory
   const repoName = path.basename(repoPath).toLowerCase().replace(/[^a-z0-9-]/g, "-");
-  const projectName = `sovereign-claw-${repoName}`;
+  const projectName = `gitclaw-${repoName}`;
 
   // Deploy the dist directory directly (static site)
   const result = execSync(

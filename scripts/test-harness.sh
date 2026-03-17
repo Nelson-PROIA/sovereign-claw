@@ -297,7 +297,7 @@ PYEOF
 
 # --- Main ---
 echo ""
-echo "🦞 Sovereign-Claw Test Harness"
+echo "🦞 GitClaw Test Harness"
 echo "================================"
 echo "  Runs: $TOTAL_RUNS"
 echo "  Repo: $REPO_URL"

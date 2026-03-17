@@ -260,7 +260,7 @@ If the plan needs changes, respond with "PLAN_REVISED" followed by the corrected
 ${finalPlan}
 
 ---
-*Sovereign-Claw planner (attempt ${attemptId})*`;
+*GitClaw planner (attempt ${attemptId})*`;
 
       issueUrl = createIssue(
         repoPath,

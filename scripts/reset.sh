@@ -1,5 +1,5 @@
 #!/bin/bash
-# Sovereign-Claw: Full reset to clean state
+# GitClaw: Full reset to clean state
 # Usage: bash scripts/reset.sh [--github]
 #   --github  Also nuke and recreate the GitHub demo repo (requires gh CLI).
 
@@ -13,24 +13,24 @@ for arg in "$@"; do
   [[ "$arg" == "--github" ]] && CLEAR_GITHUB=true
 done
 
-echo "🧹 Sovereign-Claw — Full Reset"
+echo "🧹 GitClaw — Full Reset"
 echo ""
 
 # 1. Wipe persistent memory (architecture, conversations, git insights)
 echo "  Clearing memory store..."
-rm -f ~/.sovereign-claw/memory.json
+rm -f ~/.gitclaw/memory.json
 
 # 2. Wipe cloned repos
 echo "  Removing cloned repos..."
-rm -rf ~/.sovereign-claw/repos/
+rm -rf ~/.gitclaw/repos/
 
 # 3. Wipe session state
 echo "  Clearing sessions..."
-rm -rf ~/.sovereign-claw/sessions/
+rm -rf ~/.gitclaw/sessions/
 
 # 4. Wipe build attempts
 echo "  Clearing build attempts..."
-rm -rf ~/.sovereign-claw/attempts/
+rm -rf ~/.gitclaw/attempts/
 
 # 5. Wipe pipeline artifacts (screenshots, transcripts, verdicts)
 echo "  Clearing artifacts..."

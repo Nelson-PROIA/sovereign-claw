@@ -3,7 +3,7 @@ import path from "path";
 import os from "os";
 import { Session } from "./session-types.js";
 
-const SESSIONS_DIR = path.join(os.homedir(), ".sovereign-claw", "sessions");
+const SESSIONS_DIR = path.join(os.homedir(), ".gitclaw", "sessions");
 const EXPIRY_MS = 24 * 60 * 60 * 1000; // 24 hours
 
 function ensureDir(): void {

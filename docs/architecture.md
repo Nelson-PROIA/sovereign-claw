@@ -1,4 +1,4 @@
-# Sovereign-Claw Architecture
+# GitClaw Architecture
 
 ## Agentic Workflow
 

@@ -23,7 +23,7 @@ export interface ImplementerResult {
   filesChanged: string[];
 }
 
-const SYSTEM_PROMPT = `You are the Sovereign-Claw Implementer. Given a repository context, implementation plan, and feature request, you generate the exact file changes needed.
+const SYSTEM_PROMPT = `You are the GitClaw Implementer. Given a repository context, implementation plan, and feature request, you generate the exact file changes needed.
 
 RULES:
 1. Only modify existing files or create new files that are necessary
@@ -333,7 +333,7 @@ ${operations.map((o) => `| \`${o.file}\` | ${o.action} | Auto-generated |`).join
 - [ ] Tests pass
 
 ---
-*Sovereign-Claw implementer (attempt ${attemptId})*`;
+*GitClaw implementer (attempt ${attemptId})*`;
 
       prUrl = createPullRequest(
         repoPath,

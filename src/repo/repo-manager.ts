@@ -3,7 +3,7 @@ import fs from "fs";
 import path from "path";
 import os from "os";
 
-const REPOS_DIR = path.join(os.homedir(), ".sovereign-claw", "repos");
+const REPOS_DIR = path.join(os.homedir(), ".gitclaw", "repos");
 
 export function validatePublicRepo(url: string): boolean {
   return /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+(\.git)?$/.test(url);

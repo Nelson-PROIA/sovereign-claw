@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sovereign-Claw: Delete and recreate a GitHub repo from clean local main.
+# GitClaw: Delete and recreate a GitHub repo from clean local main.
 # Usage: bash scripts/nuke-github.sh [--confirm]
 #   Without --confirm, prints what will happen and exits.
 

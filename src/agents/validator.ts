@@ -411,7 +411,7 @@ Respond with ONLY JSON.`;
           }
         }
 
-        const reviewBody = `## Sovereign-Claw Validation (${attemptId})
+        const reviewBody = `## GitClaw Validation (${attemptId})
 
 **Confidence:** ${result.confidence}%
 **Verdict:** ${result.verdict.toUpperCase()}
@@ -421,7 +421,7 @@ ${result.reasoning}${deployLine}${screenshotSection}
 ${result.issues.length > 0 ? `### Issues\n${result.issues.map((i) => `- ${i}`).join("\n")}` : "No issues found."}
 
 ---
-*Automated validation by Sovereign-Claw*`;
+*Automated validation by GitClaw*`;
 
         addPRReviewComment(repoPath, prNumber, reviewBody);
         log(`Added PR review comment with screenshots`);

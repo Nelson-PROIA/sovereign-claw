@@ -1,5 +1,5 @@
 {
-  "name": "sovereign-claw",
+  "name": "gitclaw",
   "version": "0.1.0",
   "description": "Multi-agent git pipeline — explore repos, plan features, generate code, validate with screenshots, deploy.",
   "type": "module",

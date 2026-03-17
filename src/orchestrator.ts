@@ -47,7 +47,7 @@ async function main() {
 
   if (mode === "web") {
     startServer(artifactsDir);
-    console.log(chalk.bold.cyan("\n  Sovereign-Claw Web Mode"));
+    console.log(chalk.bold.cyan("\n  GitClaw Web Mode"));
     console.log(chalk.gray("  Open http://localhost:3000 to start\n"));
     return;
   }
@@ -57,7 +57,7 @@ async function main() {
 
   console.log("");
   console.log(chalk.bold.white("\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557"));
-  console.log(chalk.bold.white("\u2551") + chalk.bold.cyan("              SOVEREIGN-CLAW v2                       ") + chalk.bold.white("\u2551"));
+  console.log(chalk.bold.white("\u2551") + chalk.bold.cyan("              GITCLAW                       ") + chalk.bold.white("\u2551"));
   console.log(chalk.bold.white("\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d"));
   console.log("");
 

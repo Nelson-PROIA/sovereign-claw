@@ -1,4 +1,4 @@
-# Sovereign-Claw
+# GitClaw
 
 Multi-agent git pipeline that explores repositories, plans features, generates code, validates with visual testing, and deploys — all through a chat interface.
 
@@ -51,8 +51,8 @@ The system is built on plain TypeScript with no agent framework. Each agent is a
 ## Setup
 
 ```bash
-git clone https://github.com/Nelson-PROIA/sovereign-claw.git
-cd sovereign-claw
+git clone https://github.com/Nelson-PROIA/gitclaw.git
+cd gitclaw
 npm install
 cp .env.example .env
 # Fill in OPENROUTER_API_KEY and GITHUB_TOKEN
