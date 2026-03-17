@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sovereign-Claw</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <!-- Status bar -->
+    <header class="status-bar">
+      <div class="brand">SOVEREIGN-CLAW</div>
+      <div class="status-info">
+        <span id="repo-badge" class="badge hidden"></span>
+        <span id="phase-badge" class="badge hidden"></span>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <!-- Chat panel -->
+      <div class="chat-panel">
+        <div id="messages" class="messages">
+          <div class="message bot">
+            <div class="message-content">
+              <p>Hello! Send me a GitHub repo URL to get started, or describe a feature you'd like to build.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Approval bar (hidden by default) -->
+        <div id="approval-bar" class="approval-bar hidden">
+          <span id="approval-label">Plan ready for review</span>
+          <div class="approval-actions">
+            <button id="btn-approve" class="btn btn-approve">Approve</button>
+            <button id="btn-reject" class="btn btn-reject">Reject</button>
+          </div>
+        </div>
+
+        <!-- Input bar -->
+        <div class="input-bar">
+          <form id="chat-form">
+            <input type="text" id="chat-input" placeholder="Type a message..." autocomplete="off">
+            <button type="submit" id="send-btn">Send</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Side panel: transcript -->
+      <div class="side-panel">
+        <h2>Agent Activity</h2>
+        <div id="transcript-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox overlay -->
+  <div id="lightbox" class="lightbox hidden">
+    <img id="lightbox-img" src="" alt="Full size">
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
